@@ -46,11 +46,11 @@ class User extends Authenticatable
     ];
 
     /**
-     * Get the car listings for the user.
+     * Get the telegram groups for the user.
      */
-    public function listings()
+    public function telegramGroups()
     {
-        return $this->hasMany(CarListing::class);
+        return $this->hasMany(TelegramGroup::class);
     }
 
     /**
